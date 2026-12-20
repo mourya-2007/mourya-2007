@@ -1,4 +1,4 @@
-<img width="100%" src="art/raghav.svg" alt="Raghav. Java, local AI and the web.">
+<img width="100%" src="art/raghav.svg" alt="Raghav under falling snow beside a Christmas tree. Java, local AI and the web.">
 
 <p align="center">
   <a href="https://mourya-2007.github.io/My-Portfolio/"><strong>Portfolio ↗</strong></a>　 /　 <a href="https://www.linkedin.com/in/mantena-mourya-raghava-varma555/">LinkedIn</a>　 /　 <a href="mailto:mmourya1101@gmail.com">Email</a>
@@ -10,7 +10,7 @@ I’m also practising data structures in Java and preparing for Google Summer of
 
 <br>
 
-<p align="center"><sub>SELECTED WORK</sub></p>
+<p align="center"><sub>✦　 SELECTED WORK　 ✦</sub></p>
 
 <p align="center">
   <a href="https://github.com/mourya-2007/StayAssist-AI"><img width="32%" src="art/work0.svg" alt="StayAssist AI · Voice concierge"></a>
@@ -31,6 +31,6 @@ I’m also practising data structures in Java and preparing for Google Summer of
 <a href="https://github.com/mourya-2007?tab=overview"><img width="100%" src="art/activity.svg" alt="GitHub snapshot from 20 December 2026. 154 contributions over a year. Animated activity from the last ten weeks."></a>
 
 <p align="center">
-  <em>Building a voice app or looking for a hackathon teammate?</em><br>
+  <em>Merry Christmas, and thanks for stopping by!</em><br>
   <a href="https://www.linkedin.com/in/mantena-mourya-raghava-varma555/"><strong>Let’s talk ↗</strong></a>
 </p>
