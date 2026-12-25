@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="192" viewBox="0 0 1200 192" role="img" aria-labelledby="title desc">
+<title id="title">Open-source contribution snapshot</title><desc id="desc">10 upstream PRs across 6 projects; 7 merged and 3 open, verified December 25, 2026.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b2424"/><stop offset="1" stop-color="#123b31"/></linearGradient><clipPath id="clip"><rect width="1200" height="192" rx="20"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="1200" height="192" fill="url(#bg)"/>
+<g font-family="monospace" font-size="13" fill="#94b7a6"><text x="29" y="32" letter-spacing="1.3">UPSTREAM PR SNAPSHOT</text><text x="1170" y="32" text-anchor="end">25 DEC 2026</text></g>
+<g stroke="#31594d" stroke-width="1"><path d="M300 52v92M600 52v92M900 52v92"/></g>
+<g font-family="Arial,sans-serif" font-size="54" font-weight="700" text-anchor="middle"><text x="150" y="107" fill="#f5f1df">10</text><text x="450" y="107" fill="#7aefaf">7</text><text x="750" y="107" fill="#f3d98c">3</text><text x="1050" y="107" fill="#f5f1df">6</text></g>
+<g font-family="monospace" font-size="15" text-anchor="middle" fill="#cbdfd2"><text x="150" y="133">PULL REQUESTS</text><text x="450" y="133">MERGED</text><text x="750" y="133">OPEN</text><text x="1050" y="133">PROJECTS</text></g>
+<rect x="29" y="155" width="1142" height="11" rx="5.5" fill="#f3d98c"/><rect x="29" y="155" width="799.4" height="11" rx="5.5" fill="#7aefaf"/>
+</g></svg>
