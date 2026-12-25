@@ -1,4 +1,4 @@
-<img width="100%" src="art/contributor-banner.svg" alt="Raghav Varma — Winter of Code. Snowy mountains and a woodland cabin.">
+<img width="100%" src="art/winter-banner.svg" alt="Raghav Varma — Winter of Code. Snowy mountains and a woodland cabin.">
 
 <p align="center">
   <a href="https://mourya-2007.github.io/My-Portfolio/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
@@ -15,11 +15,11 @@ I'm **Mantena Mourya Raghava Varma**, a CSE (AI & ML) student exploring the inte
 
 <a href="https://github.com/mourya-2007?tab=overview"><img width="100%" src="art/winter-activity.svg" alt="GitHub activity as of 25 Dec 2026: 225 contributions in the last year, 196 commits across October, November and December, 18 public repositories, and a contribution heatmap."></a>
 
-<sub>Activity data verified on my public GitHub profile on 25 Dec 2026. [View current contributions and commits](https://github.com/mourya-2007?tab=overview).</sub>
+<sub>Activity data verified on my public GitHub profile before the winter README refresh on 25 Dec 2026. [View current contributions and commits](https://github.com/mourya-2007?tab=overview).</sub>
 
 ## Open-source contributions
 
-<a href="https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&amp;type=pullrequests"><img width="100%" src="art/upstream-snapshot.svg" alt="As of 25 December 2026: 10 upstream pull requests, 7 merged, 3 open, across 6 projects."></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&amp;type=pullrequests"><img width="100%" src="art/winter-oss.svg" alt="As of 25 December 2026: 10 upstream pull requests, 7 merged, 3 open, across 6 projects."></a>
 
 | Project | Contribution | Status |
 | :--- | :--- | :--- |
