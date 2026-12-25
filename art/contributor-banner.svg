@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+<title id="title">Raghav Varma — Open source, AI and backend engineering</title>
+<desc id="desc">An animated dark emerald developer banner with a branching commit graph.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081c1c"/><stop offset="1" stop-color="#103e33"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#42e6a4"/><stop offset="1" stop-color="#e4dc91"/></linearGradient>
+  <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#8bdab1" stroke-opacity=".095"/></pattern>
+  <clipPath id="frame"><rect width="1200" height="350" rx="20"/></clipPath>
+  <style>@media (prefers-reduced-motion: no-preference) { .trace{animation:dash 12s linear infinite;} .pulse{animation:pulse 3s ease-in-out infinite;} .cursor{animation:blink 1.8s steps(1) infinite;} @keyframes dash{to{stroke-dashoffset:-300}} @keyframes pulse{50%{opacity:.35}} @keyframes blink{50%{opacity:0}} }</style>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="350" fill="url(#bg)"/>
+  <rect width="1200" height="350" fill="url(#grid)"/>
+  <circle cx="1040" cy="157" r="250" fill="#2a7858" opacity=".08"/>
+  <path d="M0 349h1200" stroke="#60e6af" stroke-opacity=".42" stroke-width="3"/>
+  <rect x="46" y="38" width="210" height="31" rx="15.5" fill="#144b3e" stroke="#378063"/>
+  <circle cx="64" cy="53.5" r="4.5" fill="#7affb4" class="pulse"/>
+  <text x="78" y="58" fill="#b5f3cf" font-family="monospace" font-size="13" letter-spacing="1">OPEN SOURCE DEV</text>
+  <text x="43" y="139" fill="#f5f1df" font-family="Arial,sans-serif" font-weight="700" font-size="77" letter-spacing="-3">Raghav Varma</text>
+  <text x="46" y="181" fill="#8ce8b6" font-family="Arial,sans-serif" font-weight="600" font-size="29" letter-spacing="-.5">Building reliable software.</text>
+  <text x="46" y="222" fill="#c9d8ce" font-family="Arial,sans-serif" font-size="19">CSE · AI &amp; ML / Backend / Open Source</text>
+  <path d="M46 254H651" stroke="#a5e2bb" stroke-opacity=".26"/>
+  <text x="46" y="291" fill="#b5f3cf" font-family="monospace" font-size="17">$</text>
+  <text x="67" y="291" fill="#ecf7ed" font-family="monospace" font-size="17">build --learn --contribute</text>
+  <rect x="329" y="276" width="8" height="20" rx="1" fill="#78f4b1" class="cursor"/>
+  <g transform="translate(728 42)">
+    <rect width="424" height="266" rx="16" fill="#091d20" stroke="#38725e" stroke-width="1.5"/>
+    <circle cx="22" cy="24" r="4" fill="#74d6a3"/><circle cx="35" cy="24" r="4" fill="#c3dc98" opacity=".7"/><circle cx="48" cy="24" r="4" fill="#639e89" opacity=".6"/>
+    <text x="400" y="28" font-family="monospace" font-size="12" text-anchor="end" fill="#99b7ad">CONTRIBUTION FLOW</text>
+    <path d="M18 44H406" stroke="#2b5248"/>
+    <path d="M56 77V222M56 98C56 135 145 102 145 144V169C145 197 56 194 56 222" fill="none" stroke="#3b745e" stroke-width="4" stroke-linecap="round"/>
+    <path class="trace" d="M56 98C56 135 145 102 145 144V169C145 197 56 194 56 222" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 13" stroke-dashoffset="0"/>
+    <g stroke="#80efb7" stroke-width="3" fill="#102f2b"><circle cx="56" cy="82" r="8"/><circle cx="145" cy="144" r="8"/><circle cx="145" cy="169" r="8"/><circle cx="56" cy="222" r="10" fill="#80efb7"/></g>
+    <g font-family="monospace" font-size="15" fill="#e6f0e6">
+      <text x="80" y="87">issue / understand</text>
+      <text x="168" y="149">fix / implement</text>
+      <text x="168" y="174">test / validate</text>
+      <text x="80" y="227" fill="#9df0b9">review / contribute</text>
+    </g>
+    <circle cx="56" cy="222" r="17" fill="none" stroke="#80efb7" stroke-opacity=".5" class="pulse"/>
+  </g>
+</g>
+</svg>
