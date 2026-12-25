@@ -1,36 +1,72 @@
-<img width="100%" src="art/raghav.svg" alt="Raghav under falling snow beside a Christmas tree. Java, local AI and the web.">
+<img width="100%" src="art/contributor-banner.svg" alt="Raghav Varma — Building reliable software. CSE, AI and ML, backend and open source.">
 
 <p align="center">
-  <a href="https://mourya-2007.github.io/My-Portfolio/"><strong>Portfolio ↗</strong></a>　 /　 <a href="https://www.linkedin.com/in/mantena-mourya-raghava-varma555/">LinkedIn</a>　 /　 <a href="mailto:mmourya1101@gmail.com">Email</a>
+  <a href="https://mourya-2007.github.io/My-Portfolio/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&amp;type=pullrequests"><strong>Pull Requests</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mantena-mourya-raghava-varma555/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:mmourya1101@gmail.com"><strong>Email</strong></a>
 </p>
 
-**Hi, I’m Raghav.** I build small web apps and experiment with local AI. In StayAssist, I’m teaching a hotel receptionist to ask for clarification. When a hotel guest says *“make that three,”* do they mean three people or three nights?
+I'm **Mantena Mourya Raghava Varma**, a CSE (AI & ML) student exploring the intersection of AI systems, backend engineering and open-source development. I'm building practical AI applications while learning how to make existing software more reliable through fixes, regression tests and documentation.
 
-I’m also practising data structures in Java and preparing for Google Summer of Code.
+**Currently:** contributing through Kharagpur Winter of Code (KWoC), strengthening Java and backend fundamentals, and preparing for Google Summer of Code (GSoC).
 
-<br>
+## Open-source contributions
 
-<p align="center"><sub>✦　 SELECTED WORK　 ✦</sub></p>
+<a href="https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&amp;type=pullrequests"><img width="100%" src="art/upstream-snapshot.svg" alt="As of 25 December 2026: 10 upstream pull requests, 7 merged, 3 open, across 6 projects."></a>
+
+| Project | Contribution | Status |
+| :--- | :--- | :--- |
+| **AI-dev-assistant** | [#1921](https://github.com/imDarshanGK/AI-dev-assistant/pull/1921) · Chat edge-case documentation | **Merged** |
+| **AI-dev-assistant** | [#1922](https://github.com/imDarshanGK/AI-dev-assistant/pull/1922) · Chat-router regression tests | Open |
+| **AI-dev-assistant** | [#1944](https://github.com/imDarshanGK/AI-dev-assistant/pull/1944) · AI-provider retry and error coverage | Open |
+| **ChurchCRM** | [#14269](https://github.com/ChurchCRM/CRM/pull/14269) · CSV localization tests | **Merged** |
+| **ChurchCRM** | [#14347](https://github.com/ChurchCRM/CRM/pull/14347) · CSV mapping isolation tests | **Merged** |
+| **ChurchCRM** | [#14350](https://github.com/ChurchCRM/CRM/pull/14350) · Retry-safe CSV group-type tests | **Merged** |
+| **pgQuant** | [#118](https://github.com/pranshu05/pgQuant/pull/118) · Deterministic portfolio sorting | **Merged** |
+| **FlashKV** | [#47](https://github.com/sidhvik17/flashkv/pull/47) · REPL parsing and quoted keys | **Merged** |
+| **Vantage** | [#39](https://github.com/debkrm/vantage/pull/39) · Express SDK middleware coverage | **Merged** |
+| **Spring Transactional Outbox** | [#122](https://github.com/dmitriy-iliyov/spring-transactional-outbox/pull/122) · Event redelivery restrictions | Open |
+
+<sub>PR statuses and counts are a snapshot as of 25 Dec 2026. [View latest PR activity](https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&type=pullrequests).</sub>
+
+### Contribution highlights
+
+- **AI systems** — regression coverage for LLM fallbacks, input validation, provider retries, exponential backoff and malformed responses.
+- **Backend reliability** — Java/Spring event redelivery rules, Kafka integration behavior and CLI argument parsing.
+- **Quality engineering** — Cypress end-to-end tests, SDK middleware coverage and deterministic PostgreSQL/Rust regression tests.
+
+## Selected projects
 
 <p align="center">
-  <a href="https://github.com/mourya-2007/StayAssist-AI"><img width="32%" src="art/work0.svg" alt="StayAssist AI · Voice concierge"></a>
-  <a href="https://github.com/mourya-2007/WARDROBE-AI"><img width="32%" src="art/work1.svg" alt="Wardrobe AI · Outfit planning"></a>
-  <a href="https://github.com/mourya-2007/ResearchX"><img width="32%" src="art/work2.svg" alt="ResearchX · Research workspace"></a>
+  <a href="https://github.com/mourya-2007/StayAssist-AI"><img width="32%" src="art/work0.svg" alt="StayAssist AI — Voice concierge"></a>
+  <a href="https://github.com/mourya-2007/WARDROBE-AI"><img width="32%" src="art/work1.svg" alt="Wardrobe AI — Outfit planning"></a>
+  <a href="https://github.com/mourya-2007/ResearchX"><img width="32%" src="art/work2.svg" alt="ResearchX — Research workspace"></a>
 </p>
 
-**[StayAssist AI](https://github.com/mourya-2007/StayAssist-AI)**　/　A hotel receptionist that follows a conversation across English and Hindi, updates room quotes and passes requests to staff. [Watch the demo ↗](https://raw.githubusercontent.com/mourya-2007/StayAssist-AI/main/static/promo.mp4)
+| Project | What I'm building |
+| :--- | :--- |
+| [**StayAssist AI**](https://github.com/mourya-2007/StayAssist-AI) | A conversational hotel concierge for English and Hindi, room quotes and staff handoffs. [Demo](https://raw.githubusercontent.com/mourya-2007/StayAssist-AI/main/static/promo.mp4) |
+| [**Wardrobe AI**](https://github.com/mourya-2007/WARDROBE-AI) | A React and Vite digital wardrobe prototype for exploring outfit combinations. |
+| [**ResearchX**](https://github.com/mourya-2007/ResearchX) | An AI-assisted research workspace for finding sources, checking claims and organizing evidence. |
+| [**Polar Dash**](https://github.com/KABIR200822/GAME-I-THON) | A Christmas-themed team game built during GAME-I-THON. [Play](https://kabir200822.github.io/GAME-I-THON/) |
 
-**[Wardrobe AI](https://github.com/mourya-2007/WARDROBE-AI)**　/　A digital wardrobe for trying out combinations of clothes you already own, built with React and Vite.
+## Engineering toolkit
 
-**[ResearchX](https://github.com/mourya-2007/ResearchX)**　/　A research workspace where AI agents find sources, check claims and bring the evidence together.
+| Area | Technologies & tools |
+| :--- | :--- |
+| **Programming** | Java · Python · JavaScript · TypeScript |
+| **Backend & data** | Spring Boot · REST APIs · PostgreSQL · SQLite |
+| **Testing & reliability** | pytest · JUnit · Cypress · Jest · Supertest |
+| **Frontend** | React · Vite · HTML · CSS |
+| **Developer workflow** | Git · GitHub · Docker · Maven |
+| **Exploring** | Machine learning · LLM applications · Kafka · Rust |
 
-<br>
+## Beyond the code
 
-<img width="100%" src="art/tools.svg" alt="Toolkit · Java, Python, JavaScript, React, SQLite and Git">
-
-<a href="https://github.com/mourya-2007?tab=overview"><img width="100%" src="art/activity.svg" alt="GitHub snapshot from 20 December 2026. 154 contributions over a year. Animated activity from the last ten weeks."></a>
+I'm interested in meaningful open-source work, reliable AI systems and collaborating with developers who care about maintainable software.
 
 <p align="center">
-  <em>Merry Christmas, and thanks for stopping by!</em><br>
-  <a href="https://www.linkedin.com/in/mantena-mourya-raghava-varma555/"><strong>Let’s talk ↗</strong></a>
+  <a href="https://github.com/mourya-2007?tab=overview">GitHub activity</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mantena-mourya-raghava-varma555/">Let's connect</a>
 </p>
