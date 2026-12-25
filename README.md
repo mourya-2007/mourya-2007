@@ -1,4 +1,4 @@
-<img width="100%" src="art/contributor-banner.svg" alt="Raghav Varma — Building reliable software. CSE, AI and ML, backend and open source.">
+<img width="100%" src="art/contributor-banner.svg" alt="Raghav Varma — Winter of Code. Snowy mountains and a woodland cabin.">
 
 <p align="center">
   <a href="https://mourya-2007.github.io/My-Portfolio/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
@@ -10,6 +10,12 @@
 I'm **Mantena Mourya Raghava Varma**, a CSE (AI & ML) student exploring the intersection of AI systems, backend engineering and open-source development. I'm building practical AI applications while learning how to make existing software more reliable through fixes, regression tests and documentation.
 
 **Currently:** contributing through Kharagpur Winter of Code (KWoC), strengthening Java and backend fundamentals, and preparing for Google Summer of Code (GSoC).
+
+## GitHub activity
+
+<a href="https://github.com/mourya-2007?tab=overview"><img width="100%" src="art/winter-activity.svg" alt="GitHub activity as of 25 Dec 2026: 225 contributions in the last year, 196 commits across October, November and December, 18 public repositories, and a contribution heatmap."></a>
+
+<sub>Activity data verified on my public GitHub profile on 25 Dec 2026. [View current contributions and commits](https://github.com/mourya-2007?tab=overview).</sub>
 
 ## Open-source contributions
 
@@ -62,9 +68,9 @@ I'm **Mantena Mourya Raghava Varma**, a CSE (AI & ML) student exploring the inte
 | **Developer workflow** | Git · GitHub · Docker · Maven |
 | **Exploring** | Machine learning · LLM applications · Kafka · Rust |
 
-## Beyond the code
+## Winter notes
 
-I'm interested in meaningful open-source work, reliable AI systems and collaborating with developers who care about maintainable software.
+Building, learning and contributing — one commit at a time. Wishing you a wonderful winter season.
 
 <p align="center">
   <a href="https://github.com/mourya-2007?tab=overview">GitHub activity</a> &nbsp;·&nbsp;
