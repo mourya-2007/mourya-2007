@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./art/christmas-banner.svg">
-  <img src="./art/christmas-banner.svg" width="100%" alt="Raghav | Open-source engineering, AI systems and backend reliability, framed by a winter landscape">
+  <source media="(max-width: 600px)" srcset="./art/editorial-hero-mobile.svg">
+  <img src="./art/editorial-hero.svg" width="100%" alt="Raghav | Open-source engineering, AI systems and backend reliability, framed by a winter landscape">
 </picture>
 
 <p align="center">
@@ -23,17 +23,17 @@ I'm a CSE (AI & ML) student, currently contributing to open source, strengthenin
 
 ## What I'm building
 
-<a href="https://github.com/mourya-2007/StayAssist-AI"><img src="./art/work0.svg" width="100%" alt="StayAssist AI — conversational hotel concierge"></a>
+<a href="https://github.com/mourya-2007/StayAssist-AI"><img src="./art/showcase-stayassist.svg" width="100%" alt="StayAssist AI — conversational hotel concierge"></a>
 
 **StayAssist AI** — A conversational hotel concierge that handles English/Hindi requests, room quotes and staff handoffs.  
 [Explore the code](https://github.com/mourya-2007/StayAssist-AI) · [Watch demo](https://raw.githubusercontent.com/mourya-2007/StayAssist-AI/main/static/promo.mp4)
 
-<a href="https://github.com/mourya-2007/WARDROBE-AI"><img src="./art/work1.svg" width="100%" alt="Wardrobe AI — digital wardrobe and outfit exploration"></a>
+<a href="https://github.com/mourya-2007/WARDROBE-AI"><img src="./art/showcase-wardrobe.svg" width="100%" alt="Wardrobe AI — digital wardrobe and outfit exploration"></a>
 
 **Wardrobe AI** — A React/Vite digital wardrobe prototype for exploring outfits and combinations.  
 [Explore the code](https://github.com/mourya-2007/WARDROBE-AI)
 
-<a href="https://github.com/mourya-2007/ResearchX"><img src="./art/work2.svg" width="100%" alt="ResearchX — AI-assisted research workspace"></a>
+<a href="https://github.com/mourya-2007/ResearchX"><img src="./art/showcase-researchx.svg" width="100%" alt="ResearchX — AI-assisted research workspace"></a>
 
 **ResearchX** — A research workspace for discovering sources, checking claims and organizing findings.  
 [Explore the code](https://github.com/mourya-2007/ResearchX)
@@ -47,6 +47,9 @@ I'm a CSE (AI & ML) student, currently contributing to open source, strengthenin
 </details>
 
 ## Open source
+
+<a href="https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&type=pullrequests"><img src="./art/showcase-oss.svg" width="100%" alt="Visual map of Raghav’s open-source contributions"></a>
+
 
 **9 verified upstream pull requests merged** as of 27 December 2026, across 6 external repositories. I contribute bug fixes, regression coverage and documentation.
 
