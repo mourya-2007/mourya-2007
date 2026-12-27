@@ -1,6 +1,6 @@
-<img src="art/northstar/studio.svg" width="100%" alt="Raghav — Mantena Mourya Raghava Varma. An animated winter coding studio with falling snow, glowing monitors and a Christmas tree.">
+<img src="art/crimson/studio.svg" width="100%" alt="Raghav — Mantena Mourya Raghava Varma. An animated winter coding studio with falling snow, glowing monitors and a Christmas tree.">
 
-<img src="art/northstar/fox.svg" width="100%" alt="A little pixel-art fox walks across the page.">
+<img src="art/crimson/fox.svg" width="100%" alt="A little pixel-art fox walks across the page.">
 
 <p align="center">
   <a href="https://mourya-2007.github.io/My-Portfolio/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
@@ -17,7 +17,7 @@ Currently contributing through **KWoC** and **WoCS**, learning Java and backend 
 
 ## Open-source work
 
-<a href="https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&amp;type=pullrequests"><img src="art/northstar/contributions.svg" width="100%" alt="13 merged upstream pull requests, 6 open upstream pull requests, and 9 repositories with merged contributions, verified 27 Dec 2026."></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&amp;type=pullrequests"><img src="art/crimson/contributions.svg" width="100%" alt="13 merged upstream pull requests, 6 open upstream pull requests, and 9 repositories with merged contributions, verified 27 Dec 2026."></a>
 
 <sub>PR counts checked on 27 Dec 2026. [All pull requests](https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&type=pullrequests) · [Live GitHub contributions and commit activity](https://github.com/mourya-2007?tab=overview)</sub>
 
@@ -34,19 +34,19 @@ Currently contributing through **KWoC** and **WoCS**, learning Java and backend 
 
 ## Projects
 
-<a href="https://github.com/mourya-2007/StayAssist-AI"><img src="art/northstar/stayassist.svg" width="100%" alt="StayAssist AI — animated voice waveform and conversational hotel concierge interface."></a>
+<a href="https://github.com/mourya-2007/StayAssist-AI"><img src="art/crimson/stayassist.svg" width="100%" alt="StayAssist AI — animated voice waveform and conversational hotel concierge interface."></a>
 
 [**StayAssist AI**](https://github.com/mourya-2007/StayAssist-AI) — a conversational hotel concierge for English and Hindi, room quotes and staff handoffs.
 
-<a href="https://github.com/mourya-2007/WARDROBE-AI"><img src="art/northstar/wardrobe.svg" width="100%" alt="Wardrobe AI — animated outfit board cycling between clothing combinations."></a>
+<a href="https://github.com/mourya-2007/WARDROBE-AI"><img src="art/crimson/wardrobe.svg" width="100%" alt="Wardrobe AI — animated outfit board cycling between clothing combinations."></a>
 
 [**Wardrobe AI**](https://github.com/mourya-2007/WARDROBE-AI) — a React and Vite digital wardrobe prototype for exploring outfit combinations.
 
-<a href="https://github.com/mourya-2007/ResearchX"><img src="art/northstar/research.svg" width="100%" alt="ResearchX — animated signals connecting source documents to a research verification graph."></a>
+<a href="https://github.com/mourya-2007/ResearchX"><img src="art/crimson/research.svg" width="100%" alt="ResearchX — animated signals connecting source documents to a research verification graph."></a>
 
 [**ResearchX**](https://github.com/mourya-2007/ResearchX) — an AI-assisted research workspace for finding sources, checking claims and organizing evidence.
 
-<a href="https://github.com/KABIR200822/GAME-I-THON"><img src="art/northstar/polar.svg" width="100%" alt="Polar Dash — falling snow and a moving gift sled in a winter mountain landscape."></a>
+<a href="https://github.com/KABIR200822/GAME-I-THON"><img src="art/crimson/polar.svg" width="100%" alt="Polar Dash — falling snow and a moving gift sled in a winter mountain landscape."></a>
 
 [**Polar Dash**](https://github.com/KABIR200822/GAME-I-THON) — a Christmas-themed team game built during GAME-I-THON. [Play it here](https://kabir200822.github.io/GAME-I-THON/).
 
@@ -61,6 +61,6 @@ Currently contributing through **KWoC** and **WoCS**, learning Java and backend 
 | Workflow | Git · GitHub · Docker · Maven |
 | Exploring | Machine learning · LLM applications · Kafka · Rust |
 
-<img src="art/northstar/fox.svg" width="100%" alt="The winter fox continues its journey.">
+<img src="art/crimson/fox.svg" width="100%" alt="The winter fox continues its journey.">
 
 <p align="center"><i>One commit at a time.</i></p>
