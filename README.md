@@ -1,78 +1,83 @@
-<img width="100%" src="art/christmas-banner.svg" alt="Raghav — Winter of Code. A cozy snowy Christmas chalet and decorated evergreen.">
+<picture>
+  <source media="(max-width: 600px)" srcset="./art/christmas-banner.svg">
+  <img src="./art/christmas-banner.svg" width="100%" alt="Raghav | Open-source engineering, AI systems and backend reliability, framed by a winter landscape">
+</picture>
 
 <p align="center">
-  <a href="https://mourya-2007.github.io/My-Portfolio/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&amp;type=pullrequests"><strong>Pull Requests</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/mantena-mourya-raghava-varma555/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="mailto:mmourya1101@gmail.com"><strong>Email</strong></a>
+  <a href="https://mourya-2007.github.io/My-Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-143A32?style=for-the-badge&logo=githubpages&logoColor=F6F3E8" alt="Portfolio"></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&type=pullrequests"><img src="https://img.shields.io/badge/OPEN_SOURCE-265D48?style=for-the-badge&logo=github&logoColor=white" alt="Open source pull requests"></a>
+  <a href="https://www.linkedin.com/in/mantena-mourya-raghava-varma555/"><img src="https://img.shields.io/badge/LINKEDIN-28394B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:mmourya1101@gmail.com"><img src="https://img.shields.io/badge/EMAIL-28394B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-I'm **Raghav**, a CSE (AI & ML) student exploring the intersection of AI systems, backend engineering and open-source development. I'm building practical AI applications while learning how to make existing software more reliable through fixes, regression tests and documentation.
+I'm **Raghav**. I build AI-powered applications and make existing software more reliable.
 
-**Currently:** contributing through Kharagpur Winter of Code (KWoC), strengthening Java and backend fundamentals, and preparing for Google Summer of Code (GSoC).
+I like the part of engineering that happens after a feature works: **testing edge cases, catching regressions, understanding failures and getting the fix upstream.**
 
-## GitHub activity
+I'm a CSE (AI & ML) student, currently contributing to open source, strengthening my Java and backend foundations, and preparing for **Google Summer of Code**.
 
-<a href="https://github.com/mourya-2007?tab=overview"><img width="100%" src="art/christmas-activity.svg" alt="GitHub activity as of 25 Dec 2026: 225 contributions in the last year, 196 commits across October, November and December, 18 public repositories, and a contribution heatmap."></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,js,ts,spring,react,postgres,docker,git,github&theme=dark">
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,spring,react,postgres,docker,git,github&theme=light" alt="Java, Python, JavaScript, TypeScript, Spring, React, PostgreSQL, Docker, Git, GitHub">
+</picture>
 
-<sub>Activity data verified on my public GitHub profile before the winter README refresh on 25 Dec 2026. [View current contributions and commits](https://github.com/mourya-2007?tab=overview).</sub>
+## What I'm building
 
-## Open-source contributions
+<a href="https://github.com/mourya-2007/StayAssist-AI"><img src="./art/work0.svg" width="100%" alt="StayAssist AI — conversational hotel concierge"></a>
 
-<a href="https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&amp;type=pullrequests"><img width="100%" src="art/christmas-contributions.svg" alt="As of 25 December 2026: 10 upstream pull requests, 7 merged, 3 open, across 6 projects."></a>
+**StayAssist AI** — A conversational hotel concierge that handles English/Hindi requests, room quotes and staff handoffs.  
+[Explore the code](https://github.com/mourya-2007/StayAssist-AI) · [Watch demo](https://raw.githubusercontent.com/mourya-2007/StayAssist-AI/main/static/promo.mp4)
 
-| Project | Contribution | Status |
-| :--- | :--- | :--- |
-| **AI-dev-assistant** | [#1921](https://github.com/imDarshanGK/AI-dev-assistant/pull/1921) · Chat edge-case documentation | **Merged** |
-| **AI-dev-assistant** | [#1922](https://github.com/imDarshanGK/AI-dev-assistant/pull/1922) · Chat-router regression tests | Open |
-| **AI-dev-assistant** | [#1944](https://github.com/imDarshanGK/AI-dev-assistant/pull/1944) · AI-provider retry and error coverage | Open |
-| **ChurchCRM** | [#14269](https://github.com/ChurchCRM/CRM/pull/14269) · CSV localization tests | **Merged** |
-| **ChurchCRM** | [#14347](https://github.com/ChurchCRM/CRM/pull/14347) · CSV mapping isolation tests | **Merged** |
-| **ChurchCRM** | [#14350](https://github.com/ChurchCRM/CRM/pull/14350) · Retry-safe CSV group-type tests | **Merged** |
-| **pgQuant** | [#118](https://github.com/pranshu05/pgQuant/pull/118) · Deterministic portfolio sorting | **Merged** |
-| **FlashKV** | [#47](https://github.com/sidhvik17/flashkv/pull/47) · REPL parsing and quoted keys | **Merged** |
-| **Vantage** | [#39](https://github.com/debkrm/vantage/pull/39) · Express SDK middleware coverage | **Merged** |
-| **Spring Transactional Outbox** | [#122](https://github.com/dmitriy-iliyov/spring-transactional-outbox/pull/122) · Event redelivery restrictions | Open |
+<a href="https://github.com/mourya-2007/WARDROBE-AI"><img src="./art/work1.svg" width="100%" alt="Wardrobe AI — digital wardrobe and outfit exploration"></a>
 
-<sub>PR statuses and counts are a snapshot as of 25 Dec 2026. [View latest PR activity](https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&type=pullrequests).</sub>
+**Wardrobe AI** — A React/Vite digital wardrobe prototype for exploring outfits and combinations.  
+[Explore the code](https://github.com/mourya-2007/WARDROBE-AI)
 
-### Contribution highlights
+<a href="https://github.com/mourya-2007/ResearchX"><img src="./art/work2.svg" width="100%" alt="ResearchX — AI-assisted research workspace"></a>
 
-- **AI systems** — regression coverage for LLM fallbacks, input validation, provider retries, exponential backoff and malformed responses.
-- **Backend reliability** — Java/Spring event redelivery rules, Kafka integration behavior and CLI argument parsing.
-- **Quality engineering** — Cypress end-to-end tests, SDK middleware coverage and deterministic PostgreSQL/Rust regression tests.
+**ResearchX** — A research workspace for discovering sources, checking claims and organizing findings.  
+[Explore the code](https://github.com/mourya-2007/ResearchX)
 
-## Selected projects
+<details>
+<summary><b>Another project: Polar Dash</b></summary>
+
+**Polar Dash** — A Christmas-themed team game built for GAME-I-THON.  
+[Source](https://github.com/KABIR200822/GAME-I-THON) · [Play in browser](https://kabir200822.github.io/GAME-I-THON/)
+
+</details>
+
+## Open source
+
+**9 verified upstream pull requests merged** as of 27 December 2026, across 7 external repositories. I contribute bug fixes, regression coverage and documentation.
+
+| Project | Selected contribution | Result |
+| :-- | :-- | :-- |
+| [wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck) | [#364](https://github.com/NAMAN-VERMA-02/wirecheck/pull/364) — detect unresolved merge markers in non-Python files | Merged |
+| [AI-dev-assistant](https://github.com/imDarshanGK/AI-dev-assistant) | [#1944](https://github.com/imDarshanGK/AI-dev-assistant/pull/1944) — AI provider regression tests · [#1921](https://github.com/imDarshanGK/AI-dev-assistant/pull/1921) — chat router documentation | Merged |
+| [ChurchCRM](https://github.com/ChurchCRM/CRM) | [#14350](https://github.com/ChurchCRM/CRM/pull/14350) — retry-safe Cypress tests · [#14347](https://github.com/ChurchCRM/CRM/pull/14347) — mapping isolation · [#14269](https://github.com/ChurchCRM/CRM/pull/14269) — translated group types | Merged |
+| [pgQuant](https://github.com/pranshu05/pgQuant) | [#118](https://github.com/pranshu05/pgQuant/pull/118) — deterministic portfolio sorting | Merged |
+| [FlashKV](https://github.com/sidhvik17/flashkv) | [#47](https://github.com/sidhvik17/flashkv/pull/47) — quoted-key parsing | Merged |
+| [Vantage](https://github.com/debkrm/vantage) | [#39](https://github.com/debkrm/vantage/pull/39) — Express SDK middleware test coverage | Merged |
+
+**Currently in review:** [buttress #140](https://github.com/v3ravani/buttress/pull/140) · [GrowthSent #49](https://github.com/kunalraha-ai/GrowthSent/pull/49) · [Spring Transactional Outbox #122](https://github.com/dmitriy-iliyov/spring-transactional-outbox/pull/122) · [AI-dev-assistant #1922](https://github.com/imDarshanGK/AI-dev-assistant/pull/1922)
+
+[See all pull requests and their live status](https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&type=pullrequests)
+
+## Contribution activity
+
+<a href="https://github.com/mourya-2007?tab=overview"><img src="./art/christmas-activity.svg" width="100%" alt="Winter-themed GitHub contribution visualization, snapshot from 25 December 2026"></a>
+
+<sub>The illustrated contribution panel is a snapshot from 25 December 2026, not a live counter. See my [current GitHub contributions](https://github.com/mourya-2007?tab=overview) for up-to-date numbers.</sub>
+
+## Engineering interests
+
+- **Backend reliability:** Java, Spring Boot, Kafka, REST APIs and resilient event workflows.
+- **Testing and tooling:** JUnit, pytest, Cypress, integration tests and reproducible regressions.
+- **AI applications:** LLM integrations, input handling, failure scenarios and product-focused interfaces.
+
+---
 
 <p align="center">
-  <a href="https://github.com/mourya-2007/StayAssist-AI"><img width="32%" src="art/work0.svg" alt="StayAssist AI — Voice concierge"></a>
-  <a href="https://github.com/mourya-2007/WARDROBE-AI"><img width="32%" src="art/work1.svg" alt="Wardrobe AI — Outfit planning"></a>
-  <a href="https://github.com/mourya-2007/ResearchX"><img width="32%" src="art/work2.svg" alt="ResearchX — Research workspace"></a>
-</p>
-
-| Project | What I'm building |
-| :--- | :--- |
-| [**StayAssist AI**](https://github.com/mourya-2007/StayAssist-AI) | A conversational hotel concierge for English and Hindi, room quotes and staff handoffs. [Demo](https://raw.githubusercontent.com/mourya-2007/StayAssist-AI/main/static/promo.mp4) |
-| [**Wardrobe AI**](https://github.com/mourya-2007/WARDROBE-AI) | A React and Vite digital wardrobe prototype for exploring outfit combinations. |
-| [**ResearchX**](https://github.com/mourya-2007/ResearchX) | An AI-assisted research workspace for finding sources, checking claims and organizing evidence. |
-| [**Polar Dash**](https://github.com/KABIR200822/GAME-I-THON) | A Christmas-themed team game built during GAME-I-THON. [Play](https://kabir200822.github.io/GAME-I-THON/) |
-
-## Engineering toolkit
-
-| Area | Technologies & tools |
-| :--- | :--- |
-| **Programming** | Java · Python · JavaScript · TypeScript |
-| **Backend & data** | Spring Boot · REST APIs · PostgreSQL · SQLite |
-| **Testing & reliability** | pytest · JUnit · Cypress · Jest · Supertest |
-| **Frontend** | React · Vite · HTML · CSS |
-| **Developer workflow** | Git · GitHub · Docker · Maven |
-| **Exploring** | Machine learning · LLM applications · Kafka · Rust |
-
-## Winter notes
-
-Building, learning and contributing — one commit at a time. Wishing you a wonderful winter season.
-
-<p align="center">
-  <a href="https://github.com/mourya-2007?tab=overview">GitHub activity</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/mantena-mourya-raghava-varma555/">Let's connect</a>
+  <b>Build thoughtfully. Test thoroughly. Contribute upstream.</b><br>
+  <sub>Made for the winter season · <a href="https://github.com/mourya-2007">github.com/mourya-2007</a></sub>
 </p>
