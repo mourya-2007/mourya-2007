@@ -7,10 +7,10 @@
   <a href="https://mourya-2007.github.io/My-Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-143A32?style=for-the-badge&logo=githubpages&logoColor=F6F3E8" alt="Portfolio"></a>
   <a href="https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&type=pullrequests"><img src="https://img.shields.io/badge/OPEN_SOURCE-265D48?style=for-the-badge&logo=github&logoColor=white" alt="Open source pull requests"></a>
   <a href="https://www.linkedin.com/in/mantena-mourya-raghava-varma555/"><img src="https://img.shields.io/badge/LINKEDIN-28394B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:mmourya1101@gmail.com"><img src="https://img.shields.io/badge/EMAIL-28394B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:mmrvarma07@gmail.com"><img src="https://img.shields.io/badge/EMAIL-28394B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-I'm **Raghav**. I build AI-powered applications and make existing software more reliable.
+I'm **Mantena Mourya Raghava Varma** — Raghav for short. I build AI-powered applications and make existing software more reliable.
 
 I like the part of engineering that happens after a feature works: **testing edge cases, catching regressions, understanding failures and getting the fix upstream.**
 
@@ -48,7 +48,7 @@ I'm a CSE (AI & ML) student, currently contributing to open source, strengthenin
 
 ## Open source
 
-**9 verified upstream pull requests merged** as of 27 December 2026, across 7 external repositories. I contribute bug fixes, regression coverage and documentation.
+**9 verified upstream pull requests merged** as of 27 December 2026, across 6 external repositories. I contribute bug fixes, regression coverage and documentation.
 
 | Project | Selected contribution | Result |
 | :-- | :-- | :-- |
