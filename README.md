@@ -15,11 +15,13 @@ I'm **Raghav**, a CSE (AI & ML) student exploring backend engineering, AI system
 
 Currently contributing through **KWoC** and **WoCS**, learning Java and backend fundamentals, and preparing for **Google Summer of Code**.
 
+## GitHub activity
+
+<a href="https://github.com/mourya-2007?tab=overview"><img src="art/crimson/activity.svg" width="100%" alt="GitHub activity dashboard: total contributions, current and longest streak, monthly commits, merged and open upstream PRs, and the contribution calendar."></a>
+
+<sub>Public GitHub activity for the last 12 months; PR counts are upstream and all-time. [Live contributions](https://github.com/mourya-2007?tab=overview) · [All pull requests](https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&type=pullrequests)</sub>
+
 ## Open-source work
-
-<a href="https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&amp;type=pullrequests"><img src="art/crimson/contributions.svg" width="100%" alt="13 merged upstream pull requests, 6 open upstream pull requests, and 9 repositories with merged contributions, verified 27 Dec 2026."></a>
-
-<sub>PR counts checked on 27 Dec 2026. [All pull requests](https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&type=pullrequests) · [Live GitHub contributions and commit activity](https://github.com/mourya-2007?tab=overview)</sub>
 
 | Repository | Highlights |
 | :--- | :--- |
