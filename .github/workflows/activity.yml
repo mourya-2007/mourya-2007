@@ -8,6 +8,7 @@ on:
     paths:
       - '.github/workflows/activity.yml'
       - 'scripts/update_activity.py'
+      - 'scripts/publish_activity.py'
 
 permissions:
   contents: write
@@ -26,15 +27,17 @@ jobs:
       - name: Generate activity artwork
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 scripts/update_activity.py
+        run: |
+          python3 scripts/update_activity.py
+          python3 scripts/publish_activity.py
       - name: Publish updated activity
         run: |
-          if git diff --quiet -- art/crimson/activity.svg; then
+          git add -A -- README.md art/crimson/activity.svg 'art/crimson/activity-*.svg'
+          if git diff --cached --quiet; then
             echo "Activity is already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add art/crimson/activity.svg
           git commit -m "chore: refresh GitHub activity"
           git push
