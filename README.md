@@ -17,7 +17,7 @@ Currently contributing through **KWoC** and **WoCS**, learning Java and backend 
 
 ## GitHub activity
 
-<a href="https://github.com/mourya-2007?tab=overview"><img src="art/crimson/activity-81ee92df2ca45bca.svg" width="100%" alt="GitHub activity dashboard: total contributions, current and longest streak, monthly commits, merged and open upstream PRs, and the contribution calendar."></a>
+<a href="https://github.com/mourya-2007?tab=overview"><img src="art/crimson/activity-88a1e373053b23d0.svg" width="100%" alt="GitHub activity dashboard: total contributions, current and longest streak, monthly commits, merged and open upstream PRs, and the contribution calendar."></a>
 
 <sub>Public GitHub activity for the last 12 months; PR counts are upstream and all-time. [Live contributions](https://github.com/mourya-2007?tab=overview) · [All pull requests](https://github.com/search?q=is%3Apr+author%3Amourya-2007+-user%3Amourya-2007&type=pullrequests)</sub>
 
